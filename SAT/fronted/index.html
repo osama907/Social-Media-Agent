@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <title>Social Auto Posting System</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div class="container">
+
+    <h1>📤 Auto Post Video to Multiple Platforms</h1>
+
+    <form id="uploadForm">
+
+        <label>Select Video:</label>
+        <input type="file" id="videoFile" accept="video/*" required />
+
+        <label>Title:</label>
+        <input type="text" id="title" placeholder="Enter title" />
+
+        <label>Caption:</label>
+        <textarea id="caption" placeholder="Enter caption"></textarea>
+
+        <label>Choose Platforms:</label>
+        <div class="platforms">
+            <label><input type="checkbox" value="facebook"> Facebook</label>
+            <label><input type="checkbox" value="instagram"> Instagram</label>
+            <label><input type="checkbox" value="linkedin"> LinkedIn</label>
+            <label><input type="checkbox" value="twitter"> Twitter (X)</label>
+            <label><input type="checkbox" value="tiktok"> TikTok</label>
+            <label><input type="checkbox" value="pinterest"> Pinterest</label>
+        </div>
+
+        <button type="submit" class="btn">Upload & Post</button>
+    </form>
+
+    <h2>📋 Recent Posts</h2>
+    <div id="posts"></div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,17 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+psycopg2-binary
+python-dotenv
+pydantic
+boto3
+ffmpeg-python
+moviepy
+celery[redis]
+redis
+requests
+python-multipart
+alembic
+aiofiles
+python-jose
+passlib
